@@ -34,7 +34,4 @@ En relación al trabajo de todo el equipo, si hemos pasado por alto algún tipo 
 
 ---
 
-Esto es solo una guía. Puedes escribir en prosa, hacer bullet points, dibujar tablas, mezclar todo. Lo importante es que **te sirva a ti** para organizar tus ideas.
-
-Y si un día no escribes nada, no pasa nada. La bitácora está cuando la necesitas.
 
